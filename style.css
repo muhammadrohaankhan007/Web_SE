@@ -1,0 +1,60 @@
+/* 🌈 Background & global styles */
+body {
+  background: linear-gradient(135deg, #dbeafe, #fef3c7);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🪟 Card design */
+.card {
+  border-radius: 1.5rem;
+  box-shadow: 0 0.8rem 2rem rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.15);
+}
+
+/* ✏️ Labels */
+.form-label {
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+/* 🧾 Input boxes */
+.form-control {
+  border-radius: 0.75rem;
+  border: 2px solid #93c5fd;
+  transition: all 0.2s ease-in-out;
+}
+
+.form-control:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.25);
+}
+
+/* 🚀 Button */
+.btn-primary {
+  border-radius: 0.75rem;
+  background-color: #2563eb;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+  transform: scale(1.03);
+}
+
+/* 🎖️ GitHub badge */
+.badge {
+  font-size: 1rem;
+  padding: 0.6rem 1rem;
+  border-radius: 1rem;
+  transition: background-color 0.3s;
+}
+
+.badge:hover {
+  background-color: #0d6efd;
+}
